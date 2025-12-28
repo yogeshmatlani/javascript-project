@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roll Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="container">
+
+        <nav>
+            <div class="nav_element">
+                <button id="theame" type="button">Dark</button>
+            </div>
+
+            <div class="nav_element">
+                <h2>Let's Play</h2>
+            </div>
+
+            <div id="counter" class="nav_element">
+                <span id="scoreText1">Player1 : 0</span>
+                <span> | </span>
+                <span id="scoreText2">Player2 : 0</span>
+            </div>
+        </nav>
+
+        <!-- Dice images and players name -->
+        <div class="dice_row">
+
+            <div class="box1">
+                <div class="dice">
+                    <p class="player1">Player1</p>
+                    <img src="dice6.png" alt="dice 6" class="img1" style="width: 170px; height: 170px;">
+                </div>
+            </div>
+
+            <div class="box2">
+                <div class="dice">
+                    <p class="player2">Player2</p>
+                    <img src="dice6.png" alt="dice 6" class="img2" style="width: 170px; height: 170px;">
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- start , edit name and other btn -->
+        <div class="btn_row">
+
+            <div class="container_btn">
+
+                <button type="button" class="btn" id="rollbtn" onclick="rollthedice()">Roll the Dice</button>
+            </div>
+
+
+            <div class="container_btn">
+                <button type="button" class="btn" id="startbtn" onclick="startgame()">Start Game</button>
+            </div>
+
+
+            <div class="container_btn">
+                <button type="button" class="btn" id="edit_btn" onclick="editNames()">Edit Names</button>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- Sounds diceroll or win. run after click the btn -->
+    <audio id="diceSound" src="dice.mp3" preload="auto"></audio>
+    <audio id="winSound" src="win.mp3" preload="auto"></audio>
+
+
+
+    <!-- Modal Box -->
+    <div id="winnerModal" class="modal">
+        <div class="modal-content">
+            <h2 id="draw_match"></h2>
+            <h2 id="winnerText"></h2>
+            <button class="btn" onclick="closeModal()">Again</button>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"> </script>
+
+
+</body>
+
+</html>
